@@ -74,7 +74,11 @@ Boa parte do que eu faço é privada. Aqui descrevo, de forma geral, o que cada 
 
 ## GitHub
 
-Em 2026, até 26 de novembro: 3 commits públicos e 1.409 contribuições em repositórios privados (commits, pull requests e issues). Números de consulta manual feita em 26/11/2026.
+<div align="center">
+
+<img src="assets/contribuicoes-2026.svg" width="100%" alt="Gráfico animado: 3 commits públicos e 1.409 contribuições em repositórios privados em 2026, até 26 de novembro" />
+
+</div>
 
 ## Contato e redes
 
