@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Matheus%20Muniz&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" alt="Banner de Matheus Muniz" />
 
@@ -76,7 +76,7 @@ Boa parte do que eu faço é privada. Aqui descrevo, de forma geral, o que cada 
 
 <div align="center">
 
-<img src="assets/contribuicoes-2026.svg" width="100%" alt="Gráfico de pizza animado: 1.232 commits em 2026 divididos por tipo de projeto" />
+<img src="assets/pizza-2026.svg" width="100%" alt="Gráfico de pizza animado: 1.232 commits em 2026 divididos por tipo de projeto" />
 
 </div>
 
