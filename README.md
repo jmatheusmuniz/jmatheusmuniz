@@ -68,10 +68,6 @@ Boa parte do que eu faço é privada. Aqui descrevo, de forma geral, o que cada 
 
 - Estúdio de vídeos virais feito com Remotion e three.js
 
-### Projeto público
-
-- [peakcut](https://github.com/jmatheusmuniz/peakcut): fork de uma ferramenta de cortes automáticos de vídeos longos e lives com IA. Roda na sua própria máquina e usa a sua chave de IA.
-
 ### Estudos
 
 - Exercícios e programas de estudo em Java e Python
