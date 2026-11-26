@@ -74,11 +74,7 @@ Boa parte do que eu faço é privada. Aqui descrevo, de forma geral, o que cada 
 
 ## GitHub
 
-<div align="center">
-
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=jmatheusmuniz&show_icons=true&theme=tokyonight&hide_border=true&count_private=false)
-
-</div>
+Em 2026, até 26 de novembro: 3 commits públicos e 1.409 contribuições em repositórios privados (commits, pull requests e issues). Números de consulta manual feita em 26/11/2026.
 
 ## Contato e redes
 
