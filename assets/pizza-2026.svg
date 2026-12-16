@@ -28,38 +28,38 @@
     }
   </style>
 
-  <rect x="1" y="1" width="858" height="418" rx="16" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <rect x="1" y="1" width="858" height="418" rx="16" fill="#1e1e2e" stroke="#313244" stroke-width="1"/>
 
-  <text x="32" y="50" fill="#e6edf3" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" class="texto">Commits de 2026 por tipo de projeto</text>
-  <text x="32" y="76" fill="#8b949e" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="14" class="texto">1.232 commits no branch principal, incluindo repositórios privados · dados de 26/11/2026</text>
+  <text x="32" y="50" fill="#cdd6f4" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" class="texto">Commits de 2026 por tipo de projeto</text>
+  <text x="32" y="76" fill="#a6adc8" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="14" class="texto">1.232 commits no branch principal, incluindo repositórios privados · dados de 26/11/2026</text>
 
   <g>
-    <circle cx="190" cy="236" r="60" fill="none" stroke="#58a6ff" stroke-width="120" transform="rotate(-90 190 236)" style="--l: 183.29" class="fatia f1"/>
-    <circle cx="190" cy="236" r="60" fill="none" stroke="#a371f7" stroke-width="120" transform="rotate(85.03 190 236)" style="--l: 71.91" class="fatia f2"/>
-    <circle cx="190" cy="236" r="60" fill="none" stroke="#d29922" stroke-width="120" transform="rotate(153.70 190 236)" style="--l: 24.48" class="fatia f3"/>
-    <circle cx="190" cy="236" r="60" fill="none" stroke="#3fb950" stroke-width="120" transform="rotate(177.08 190 236)" style="--l: 93.95" class="fatia f4"/>
-    <circle cx="190" cy="236" r="60" fill="none" stroke="#db61a2" stroke-width="120" transform="rotate(266.79 190 236)" style="--l: 3.37" class="fatia f5"/>
+    <circle cx="190" cy="236" r="60" fill="none" stroke="#89b4fa" stroke-width="120" transform="rotate(-90 190 236)" style="--l: 183.29" class="fatia f1"/>
+    <circle cx="190" cy="236" r="60" fill="none" stroke="#cba6f7" stroke-width="120" transform="rotate(85.03 190 236)" style="--l: 71.91" class="fatia f2"/>
+    <circle cx="190" cy="236" r="60" fill="none" stroke="#fab387" stroke-width="120" transform="rotate(153.70 190 236)" style="--l: 24.48" class="fatia f3"/>
+    <circle cx="190" cy="236" r="60" fill="none" stroke="#a6e3a1" stroke-width="120" transform="rotate(177.08 190 236)" style="--l: 93.95" class="fatia f4"/>
+    <circle cx="190" cy="236" r="60" fill="none" stroke="#f5c2e7" stroke-width="120" transform="rotate(266.79 190 236)" style="--l: 3.37" class="fatia f5"/>
   </g>
 
-  <circle cx="390" cy="152" r="8" fill="#58a6ff" class="texto legenda"/>
-  <text x="408" y="157" fill="#c9d1d9" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="16" class="texto legenda">Sistemas e apps</text>
-  <text x="820" y="157" text-anchor="end" fill="#58a6ff" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" class="texto legenda">599 · 49%</text>
+  <circle cx="390" cy="152" r="8" fill="#89b4fa" class="texto legenda"/>
+  <text x="408" y="157" fill="#bac2de" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="16" class="texto legenda">Sistemas e apps</text>
+  <text x="820" y="157" text-anchor="end" fill="#89b4fa" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" class="texto legenda">599 · 49%</text>
 
-  <circle cx="390" cy="198" r="8" fill="#a371f7" class="texto legenda-2"/>
-  <text x="408" y="203" fill="#c9d1d9" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="16" class="texto legenda-2">Bots/IA's</text>
-  <text x="820" y="203" text-anchor="end" fill="#a371f7" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" class="texto legenda-2">235 · 19%</text>
+  <circle cx="390" cy="198" r="8" fill="#cba6f7" class="texto legenda-2"/>
+  <text x="408" y="203" fill="#bac2de" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="16" class="texto legenda-2">Bots/IA's</text>
+  <text x="820" y="203" text-anchor="end" fill="#cba6f7" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" class="texto legenda-2">235 · 19%</text>
 
-  <circle cx="390" cy="244" r="8" fill="#d29922" class="texto legenda-3"/>
-  <text x="408" y="249" fill="#c9d1d9" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="16" class="texto legenda-3">Sites e portfólios</text>
-  <text x="820" y="249" text-anchor="end" fill="#d29922" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" class="texto legenda-3">80 · 6%</text>
+  <circle cx="390" cy="244" r="8" fill="#fab387" class="texto legenda-3"/>
+  <text x="408" y="249" fill="#bac2de" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="16" class="texto legenda-3">Sites e portfólios</text>
+  <text x="820" y="249" text-anchor="end" fill="#fab387" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" class="texto legenda-3">80 · 6%</text>
 
-  <circle cx="390" cy="290" r="8" fill="#3fb950" class="texto legenda-4"/>
-  <text x="408" y="295" fill="#c9d1d9" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="16" class="texto legenda-4">Outros (lives, overlays e vídeos)</text>
-  <text x="820" y="295" text-anchor="end" fill="#3fb950" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" class="texto legenda-4">307 · 25%</text>
+  <circle cx="390" cy="290" r="8" fill="#a6e3a1" class="texto legenda-4"/>
+  <text x="408" y="295" fill="#bac2de" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="16" class="texto legenda-4">Outros (lives, overlays e vídeos)</text>
+  <text x="820" y="295" text-anchor="end" fill="#a6e3a1" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" class="texto legenda-4">307 · 25%</text>
 
-  <circle cx="390" cy="336" r="8" fill="#db61a2" class="texto legenda-5"/>
-  <text x="408" y="341" fill="#c9d1d9" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="16" class="texto legenda-5">Estudos</text>
-  <text x="820" y="341" text-anchor="end" fill="#db61a2" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" class="texto legenda-5">11 · 1%</text>
+  <circle cx="390" cy="336" r="8" fill="#f5c2e7" class="texto legenda-5"/>
+  <text x="408" y="341" fill="#bac2de" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="16" class="texto legenda-5">Estudos</text>
+  <text x="820" y="341" text-anchor="end" fill="#f5c2e7" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" class="texto legenda-5">11 · 1%</text>
 
-  <text x="32" y="404" fill="#8b949e" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="13" class="texto rodape">Também em 2026: 74 pull requests e commits em 32 repositórios.</text>
+  <text x="32" y="404" fill="#a6adc8" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="13" class="texto rodape">Também em 2026: 74 pull requests e commits em 32 repositórios.</text>
 </svg>
